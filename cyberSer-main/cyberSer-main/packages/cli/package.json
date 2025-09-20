@@ -1,0 +1,27 @@
+{
+  "name": "cyberserver-cli",
+  "version": "0.0.19",
+  "type": "module",
+  "bin": {
+    "create-cyberserver": "src/cli.mjs"
+  },
+  "scripts": {
+    "build": "babel src --out-dir dist"
+  },
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.3.0",
+    "child_process": "^1.0.2",
+    "commander": "^12.1.0",
+    "figlet": "^1.7.0",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^8.2.0",
+    "path": "^0.12.7",
+    "simple-git": "^3.25.0"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.22.5",
+    "@babel/core": "^7.22.5",
+    "@babel/preset-env": "^7.22.5"
+  }
+}
